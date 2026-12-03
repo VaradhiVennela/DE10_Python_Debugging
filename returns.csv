@@ -1,0 +1,5 @@
+return_id,order_id,return_date,return_reason
+1,101,2026-11-01, Damaged product
+2,103,2026-11-02,Wrong item
+3,105,2026-11-03, Size issue
+4,106,2026-11-04,Not as described
